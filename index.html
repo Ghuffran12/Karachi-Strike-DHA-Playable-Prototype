@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#090e12" />
+  <title>KARACHI STRIKE — Survive the City</title>
+</head>
+<body>
+  <div id="app">
+    <div id="menu" class="screen">
+      <div class="menu-copy">
+        <div class="eyebrow">A CINEMATIC SURVIVAL EXPERIENCE</div>
+        <h1>KARACHI<br><span>STRIKE</span></h1>
+        <p class="tagline">SURVIVE THE CITY. COMPLETE THE MISSION.</p>
+        <p class="intro">The city has gone quiet. Your first assignment begins in DHA.</p>
+        <button id="start">DEPLOY — CHAPTER 01</button>
+        <div class="menu-foot">EARLY PLAYABLE BUILD · DHA VERTICAL SLICE</div>
+      </div>
+      <div class="menu-location">KARACHI, PAKISTAN <span>02:17 AM</span></div>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div class="hud-top">
+        <div class="location"><small>CHAPTER 01 / DHA KARACHI</small><strong>THE SILENT NEIGHBOURHOOD</strong></div>
+        <div class="objective"><small>PRIMARY OBJECTIVE</small><strong id="objective">Find the emergency transmitter</strong></div>
+        <button id="pause" class="small-btn">Ⅱ</button>
+      </div>
+      <div class="hud-bottom">
+        <div class="status-panel">
+          <div class="meter-label"><span>HEALTH</span><b id="healthText">100</b></div>
+          <div class="meter"><i id="healthBar"></i></div>
+          <div class="meter-label"><span>ARMOUR</span><b id="armourText">50</b></div>
+          <div class="meter armour"><i id="armourBar"></i></div>
+        </div>
+        <div class="ammo-panel"><small>STANDARD ISSUE</small><strong id="ammo">12 <span>/ 48</span></strong><small id="weaponName">FIELD SIDEARM</small></div>
+        <div class="mission-panel"><small>SUPPLIES</small><strong>MEDKIT <span id="medkits">1</span> · AMMO <span id="reserve">48</span></strong><small id="wave">AREA CLEAR</small></div>
+      </div>
+      <div id="prompt" class="prompt hidden">PRESS E TO INTERACT</div>
+      <div id="toast" class="toast hidden"></div>
+      <div id="crosshair">+</div>
+      <div id="controls-help">WASD MOVE · MOUSE LOOK · CLICK FIRE · R RELOAD · E INTERACT · SHIFT SPRINT · ESC PAUSE</div>
+    </div>
+
+    <div id="pauseScreen" class="screen hidden overlay">
+      <div class="dialog"><div class="eyebrow">FIELD OPERATIONS</div><h2>MISSION PAUSED</h2><button id="resume">RESUME</button><button id="restart" class="secondary">RESTART CHAPTER</button></div>
+    </div>
+    <div id="endScreen" class="screen hidden overlay">
+      <div class="dialog"><div class="eyebrow">MISSION REPORT</div><h2 id="endTitle">MISSION COMPLETE</h2><p id="endCopy">The transmitter is online.</p><button id="again">PLAY AGAIN</button></div>
+    </div>
+    <div id="damageFlash"></div>
+    <canvas id="game"></canvas>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
